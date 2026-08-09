@@ -1,1 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>alme's music player</title>
 
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="alme-player">
+
+    <div class="player-header">
+      <span class="header-icon">☕</span>
+      <span>today's soundtrack</span>
+    </div>
+
+    <div class="player-content">
+
+      <img
+        id="cover"
+        src="https://picsum.photos/640/360?grayscale"
+        alt="Portada de la canción"
+      >
+
+      <div class="song-info">
+        <h1 id="song-title">From The Start</h1>
+        <p id="artist">Laufey</p>
+        <span class="listening">today i'm listening to...</span>
+      </div>
+
+      <div class="progress-container">
+        <div class="progress-bar">
+          <div id="progress"></div>
+        </div>
+
+        <div class="time">
+          <span id="current-time">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="previous" type="button">⏮</button>
+        <button id="play" type="button">▶</button>
+        <button id="next" type="button">⏭</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <audio id="audio"></audio>
+
+  <script src="songs.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
+</html>
