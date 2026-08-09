@@ -1,1 +1,229 @@
+/* ========================================
+   ALME'S MUSIC PLAYER
+   Diseño principal
+   ======================================== */
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: transparent;
+  font-family: Georgia, serif;
+}
+
+/* Contenedor completo del reproductor */
+
+#alme-player {
+  width: 270px;
+  margin: 0 auto;
+  background: #F8F3ED;
+  border: 2px solid #B58A67;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.12);
+  color: #4F3A2F;
+}
+
+/* ========================================
+   TÍTULO
+   ======================================== */
+
+.player-header {
+  width: 100%;
+  padding: 10px 12px;
+  background: #B58A67;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+}
+
+.header-icon {
+  margin-right: 3px;
+}
+
+/* ========================================
+   CONTENIDO
+   ======================================== */
+
+.player-content {
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+}
+
+/* ========================================
+   PORTADA
+   ======================================== */
+
+#cover {
+  display: block;
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 9px;
+  margin: 0 auto 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* ========================================
+   INFORMACIÓN DE LA CANCIÓN
+   ======================================== */
+
+.song-info {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+
+.song-info h1 {
+  margin: 0;
+  padding: 0;
+  color: #4F3A2F;
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: bold;
+}
+
+.song-info p {
+  margin: 2px 0 3px;
+  padding: 0;
+  color: #8A6A55;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.listening {
+  display: block;
+  margin-top: 4px;
+  color: #A48770;
+  font-size: 11px;
+  font-style: italic;
+}
+
+/* ========================================
+   BARRA DE PROGRESO
+   ======================================== */
+
+.progress-container {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #D9C8B8;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+#progress {
+  width: 0%;
+  height: 100%;
+  background: #9C7452;
+  border-radius: 20px;
+  transition: width 0.1s linear;
+}
+
+/* ========================================
+   TIEMPO
+   ======================================== */
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 5px;
+  color: #7A604B;
+  font-size: 10px;
+}
+
+/* ========================================
+   BOTONES
+   ======================================== */
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.controls button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 34px;
+  height: 34px;
+
+  padding: 0;
+  margin: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #CDB396;
+  color: #4F3A2F;
+
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.controls button:hover {
+  transform: scale(1.08);
+  background: #B99674;
+}
+
+.controls button:active {
+  transform: scale(0.95);
+}
+
+/* ========================================
+   BOTÓN PLAY
+   ======================================== */
+
+#play {
+  width: 38px;
+  height: 38px;
+  font-size: 15px;
+}
+
+/* ========================================
+   ANIMACIÓN DE LA PORTADA
+   ======================================== */
+
+#cover.changing {
+  opacity: 0;
+  transform: scale(0.98);
+}
+
+/* ========================================
+   ADAPTACIÓN PARA PANTALLAS PEQUEÑAS
+   ======================================== */
+
+@media (max-width: 350px) {
+  #alme-player {
+    width: 100%;
+    max-width: 270px;
+  }
+}
